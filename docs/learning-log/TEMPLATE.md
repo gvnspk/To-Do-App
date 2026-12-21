@@ -10,7 +10,7 @@
 ## Key learnings (in my own words)
 -
 
-## Interview explanation (5 lines, as if asked in a round)
+## Explanation in my own words
 -
 
 ## What confused me / to revisit
