@@ -1,0 +1,8 @@
+target/
+build/
+node_modules/
+dist/
+*.class
+.idea/
+.vscode/
+.env
