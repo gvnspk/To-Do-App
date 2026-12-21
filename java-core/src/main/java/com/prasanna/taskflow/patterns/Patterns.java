@@ -5,7 +5,7 @@ import java.util.*;
 import java.util.concurrent.CopyOnWriteArrayList;
 
 /**
- * Week 2: design patterns, each with interview talking points.
+ * Week 2: design patterns used in the app.
  * TODO(week-2): split each pattern into its own file as you study it,
  * and write the "when to use / trade-offs" notes in your learning log.
  */
