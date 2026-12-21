@@ -1,0 +1,26 @@
+# Week 15: Kubernetes. TODO: config/secrets, ingress, HPA.
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: taskflow-backend }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: taskflow-backend } }
+  template:
+    metadata: { labels: { app: taskflow-backend } }
+    spec:
+      containers:
+        - name: backend
+          image: taskflow-backend:latest
+          ports: [{ containerPort: 8080 }]
+          readinessProbe: { httpGet: { path: /actuator/health, port: 8080 }, initialDelaySeconds: 10 }
+          livenessProbe: { httpGet: { path: /actuator/health, port: 8080 }, initialDelaySeconds: 30 }
+          resources:
+            requests: { cpu: "250m", memory: "512Mi" }
+            limits: { cpu: "1", memory: "1Gi" }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: taskflow-backend }
+spec:
+  selector: { app: taskflow-backend }
+  ports: [{ port: 80, targetPort: 8080 }]
