@@ -1,1 +1,18 @@
-{"background_color":"#0f172a","description":"To-do app with daily progress tracking and analytics for the Europe backend study plan.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icons/icon.svg","type":"image/svg+xml"}],"name":"TaskFlow — Daily Progress & Analytics","scope":".","short_name":"TaskFlow","start_url":".","theme_color":"#4f46e5"}
+{
+  "background_color": "#0f172a",
+  "description": "To-do PWA with daily progress tracking and data analytics.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icons/icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "name": "TaskFlow \u2014 Daily Progress & Analytics",
+  "scope": ".",
+  "short_name": "TaskFlow",
+  "start_url": ".",
+  "theme_color": "#4f46e5"
+}
