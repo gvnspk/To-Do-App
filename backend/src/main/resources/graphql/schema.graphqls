@@ -1,0 +1,15 @@
+# Week 12: GraphQL with Spring. TODO: data fetchers, N+1 with @BatchMapping.
+type Task {
+  id: ID!
+  title: String!
+  status: String!
+  priority: String!
+}
+type Query {
+  tasks(status: String): [Task!]!
+  task(id: ID!): Task
+}
+type Mutation {
+  createTask(title: String!, priority: String): Task!
+  completeTask(id: ID!): Task!
+}
