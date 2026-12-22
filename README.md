@@ -51,6 +51,15 @@ c-examples/   C programming examples
 ```
 
 ## Run the PWA
+
+**On your phone (GitHub Pages):** in this repo go to
+*Settings → Pages → Build and deployment → Deploy from a branch*, choose
+`main` and `/ (root)`, then save. The app will be served from the repo's
+GitHub Pages URL (the root page redirects to `pwa/`). Open that URL in
+Safari, tap *Share → Add to Home Screen*, and it installs like a native
+app and works offline.
+
+**Locally:**
 ```bash
 cd pwa && python3 -m http.server 8000
 # open http://localhost:8000 — installable, works offline after first load
