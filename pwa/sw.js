@@ -1,8 +1,9 @@
 // TaskFlow service worker — offline-first app shell cache.
 // Week 17-19 learning: cache strategies (cache-first for shell, network-first for API later).
-const CACHE = "taskflow-v1";
+const CACHE = "taskflow-v2";
 const SHELL = ["./", "./index.html", "./styles.css", "./app.js",
-               "./manifest.webmanifest", "./icons/icon.svg"];
+               "./manifest.webmanifest", "./icons/icon.svg", "./icons/icon-192.png",
+               "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
